@@ -1,36 +1,64 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🛍️ LojaRoupas — Home de e-commerce de moda
 
-## Getting Started
+Estudo de layout que recria a **página inicial de uma loja de roupas** (inspirada na Bershka) com **Next.js 16**, **React 19** e **Tailwind CSS 4**. O foco do projeto é praticar componentes visuais, otimização de imagens e efeitos de interação com classes utilitárias.
 
-First, run the development server:
+> Projeto de estudo, sem fins comerciais. Marca e imagens pertencem aos seus respectivos donos.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+---
+
+## ✨ O que tem na página
+
+- Banners de categoria (**Women / Men**) lado a lado
+- Efeito de **zoom suave no hover** (`group-hover:scale-105` + `transition-transform`)
+- **Gradiente sobre a imagem** para dar contraste ao texto
+- Imagens remotas otimizadas com o componente **`next/image`** (`priority` para o conteúdo acima da dobra)
+
+---
+
+## 🛠️ Tecnologias
+
+- **Next.js 16** (App Router)
+- **React 19** com **React Compiler**
+- **TypeScript**
+- **Tailwind CSS 4**
+- **ESLint** (`eslint-config-next`)
+
+---
+
+## 📁 Estrutura
+
+```text
+src/app/
+├── layout.tsx    # Layout raiz e fontes
+├── page.tsx      # Home com os banners
+└── globals.css   # Tailwind
+next.config.ts    # Domínios liberados para next/image
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+---
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## ▶️ Como rodar
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+git clone https://github.com/G-Souto/LojaRoupas.git
+cd LojaRoupas
+npm install
+npm run dev
+```
 
-## Learn More
+Acesse **http://localhost:3000**.
 
-To learn more about Next.js, take a look at the following resources:
+---
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## 🗺️ Próximos passos
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+- [ ] Header com menu e busca
+- [ ] Vitrine de produtos com filtros por categoria
+- [ ] Página de produto e carrinho
+- [ ] Layout responsivo para celular
 
-## Deploy on Vercel
+---
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## 👨‍💻 Autor
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+**Gustavo Souto de Melo** — [LinkedIn](https://www.linkedin.com/in/gustavo-souto-melo) · [GitHub](https://github.com/G-Souto)
